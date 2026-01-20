@@ -1,0 +1,9 @@
+﻿@model List<Movie>
+
+@foreach (var m in Model)
+{
+    <div>
+        <h2>@m.Title (@m.Title)</h2>
+        <p>Genre: @m.Genre</p>
+    </div>
+}
